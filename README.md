@@ -19,7 +19,7 @@ citations et interfaces administrateur/utilisateur légères.
 - porte de preuve et abstention pour les questions hors corpus ;
 - génération locale avec Qwen3-1.7B et llama.cpp ;
 - validation des nombres et hydratation déterministe des citations ;
-- interfaces en HTML, CSS et JavaScript natifs, sans framework frontend.
+- interfaces en HTML, CSS et JavaScript natifs.
 
 ## Architecture
 
@@ -89,7 +89,7 @@ python -m pip install -r requirements-embeddings.txt
 ```
 
 Copiez `.env.example` vers `.env` uniquement si un téléchargement Hugging Face
-le nécessite. Ne versionnez jamais ce fichier.
+le nécessite.
 
 ## Utilisation
 
@@ -112,17 +112,6 @@ Ouvrir `http://127.0.0.1:8091/chat`.
 Les commandes détaillées d'ingestion, d'indexation et de benchmark sont
 documentées dans [docs/](docs/).
 
-## Résultats du corpus CMR 2024
-
-- 73 pages normalisées ;
-- 44 chunks textuels BGE-M3 ;
-- 37 pages complexes ColSmol ;
-- retrieval hybride : Recall@5 de 100 % sur 30 questions répondables ;
-- calibration de l'abstention : 6/6 questions hors corpus refusées ;
-- génération locale Q8 retenue comme profil de référence.
-
-Ces chiffres décrivent le jeu d'évaluation du prototype et ne constituent pas
-une garantie de qualité générale sur d'autres rapports.
 
 ## Documentation
 
