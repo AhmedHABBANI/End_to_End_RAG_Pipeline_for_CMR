@@ -1,0 +1,15 @@
+{
+  "text": {
+    "model": "BAAI/bge-m3",
+    "batch_size": 2,
+    "normalize_embeddings": true,
+    "top_k": 5
+  },
+  "visual": {
+    "model": "vidore/colSmol-500M",
+    "sample_pages": [12, 18, 19, 25, 30, 70],
+    "initial_page_limit": 1,
+    "top_k": 5,
+    "dtype_cpu": "float32"
+  }
+}

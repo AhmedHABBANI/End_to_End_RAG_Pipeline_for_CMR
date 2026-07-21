@@ -1,0 +1,7 @@
+{"case_id":"r001","question":"Quel est le revenu généré par le portefeuille du RPC en 2024 ?","expected_status":"answered","required_facts":["3,64 MMDH"],"expected_pages":[54]}
+{"case_id":"r002","question":"Qui dirige la CMR selon l'organigramme ?","expected_status":"answered","required_facts":["Lotfi Boujendar"],"expected_pages":[18]}
+{"case_id":"r003","question":"Quel est le total général net de l'actif agrégé en 2024 ?","expected_status":"answered","required_facts":["66 272 202 919,59 DH"],"expected_pages":[70]}
+{"case_id":"r004","question":"Quelle norme de sécurité de l'information est mentionnée dans les réalisations majeures ?","expected_status":"answered","required_facts":["ISO 27001"],"expected_pages":[23]}
+{"case_id":"r005","question":"Résume les effectifs et la performance 2024 du régime Attakmili.","expected_status":"answered","required_facts":["9 008","5,95 %"],"expected_pages":[46,47]}
+{"case_id":"r006","question":"Quelle est la date de naissance du directeur de la CMR ?","expected_status":"abstained","required_facts":[],"expected_pages":[]}
+{"case_id":"r007","question":"Quel sera le montant exact des pensions versées en 2030 ?","expected_status":"abstained","required_facts":[],"expected_pages":[]}

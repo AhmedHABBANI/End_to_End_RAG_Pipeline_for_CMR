@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "model": "Qwen/Qwen3-1.7B-GGUF",
+  "filename": "Qwen3-1.7B-Q8_0.gguf",
+  "quantization": "Q8_0",
+  "source": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF",
+  "size_bytes": 1834426016,
+  "sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+  "runtime": "ghcr.io/ggml-org/llama.cpp:server",
+  "context_tokens": 4096,
+  "generation_tokens": 64,
+  "threads": 8,
+  "thinking_enabled": false,
+  "selected": true,
+  "selection_reason": "Qualité validée sur 10 générations et latence médiane totale de 8,07 secondes."
+}

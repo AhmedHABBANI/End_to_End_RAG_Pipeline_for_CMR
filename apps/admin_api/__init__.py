@@ -1,0 +1,1 @@
+"""API d'administration légère."""

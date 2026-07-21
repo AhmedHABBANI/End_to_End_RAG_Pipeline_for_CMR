@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administration · CMR RAG</title>
+  <link rel="stylesheet" href="/admin/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">CMR · Assistant documentaire</p>
+      <h1>Centre de contrôle RAG</h1>
+    </div>
+    <div class="health"><span id="health-dot"></span><span id="health-label">Connexion…</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Corpus actif</p>
+        <h2 id="document-title">Chargement du rapport…</h2>
+        <p id="document-meta" class="muted"></p>
+      </div>
+      <span id="document-status" class="status">—</span>
+    </section>
+
+    <section id="metrics" class="metrics" aria-label="Indicateurs du rapport"></section>
+
+    <section class="workspace">
+      <aside class="panel jobs-panel">
+        <div class="upload-block">
+          <p class="eyebrow">Nouveau rapport</p>
+          <h2>Importer un PDF</h2>
+          <form id="upload-form" class="upload-form">
+            <label>Fichier PDF<input id="pdf-file" type="file" accept="application/pdf,.pdf" required></label>
+            <label>Titre<input id="pdf-title" type="text" placeholder="Rapport d'activité 2025" required></label>
+            <label>Année<input id="pdf-year" type="number" min="1900" max="2100" value="2025" required></label>
+            <button id="upload-button" type="submit">Importer et traiter</button>
+            <p id="upload-message" class="muted"></p>
+          </form>
+        </div>
+        <div class="section-heading">
+          <div><p class="eyebrow">Traitements</p><h2>État du pipeline</h2></div>
+        </div>
+        <div id="jobs"></div>
+      </aside>
+
+      <section class="panel pages-panel">
+        <div class="section-heading pages-heading">
+          <div><p class="eyebrow">Contrôle documentaire</p><h2>Pages du rapport</h2></div>
+          <span id="pages-count" class="muted"></span>
+        </div>
+        <form id="filters" class="filters">
+          <label>Route
+            <select id="route-filter">
+              <option value="">Toutes</option>
+              <option value="text">Texte</option>
+              <option value="multimodal">Multimodale</option>
+              <option value="section_divider">Séparateur</option>
+              <option value="skip_frontmatter">Préliminaire</option>
+              <option value="skip_blank">Vide</option>
+            </select>
+          </label>
+          <label class="search-label">Recherche
+            <input id="search-filter" type="search" placeholder="Section, titre ou contenu…">
+          </label>
+          <button type="submit">Filtrer</button>
+        </form>
+        <div id="pages" class="pages-grid"></div>
+        <div class="pagination">
+          <button id="previous" type="button" class="secondary">Précédent</button>
+          <span id="page-position" class="muted"></span>
+          <button id="next" type="button" class="secondary">Suivant</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="page-dialog">
+    <button id="dialog-close" class="dialog-close" aria-label="Fermer">×</button>
+    <div class="dialog-layout">
+      <img id="dialog-image" alt="Aperçu de la page">
+      <article>
+        <p id="dialog-route" class="eyebrow"></p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-reasons" class="muted"></p>
+        <h3>Texte nettoyé</h3>
+        <pre id="dialog-text"></pre>
+      </article>
+    </div>
+  </dialog>
+
+  <script src="/admin/app.js" defer></script>
+</body>
+</html>

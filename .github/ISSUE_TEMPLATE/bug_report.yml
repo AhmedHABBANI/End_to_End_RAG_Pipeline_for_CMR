@@ -1,0 +1,25 @@
+name: Bug
+description: Signaler un comportement incorrect et reproductible
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Comportement observé
+      description: Décrivez le problème sans inclure de secret ni de donnée privée.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Étapes de reproduction
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Résultat attendu
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Environnement
+      placeholder: Windows, version Python, CPU/GPU

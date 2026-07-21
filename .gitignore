@@ -1,0 +1,49 @@
+# Environnements et caches Python
+.venv/
+.venv-embeddings/
+venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+# Outils et système
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+.hf-cache/
+.model-cache/
+.verification/
+.artifact-build/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.agents/
+.codex/
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Artefacts temporaires
+data/**
+!data/README.md
+cmr_rag_ingestion_phase1/
+*.log
+
+# Artefacts ML et bases locales
+*.gguf
+*.safetensors
+*.bin
+*.npy
+*.npz
+qdrant_storage/
+
+# Sorties de couverture et de build
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/

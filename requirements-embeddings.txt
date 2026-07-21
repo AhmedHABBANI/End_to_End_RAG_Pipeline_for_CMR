@@ -1,0 +1,9 @@
+# Environnement séparé de benchmark — phase 3
+sentence-transformers>=5.0,<6.0
+colpali-engine==0.3.16
+transformers>=4.46.3
+torch>=2.7
+torchvision
+numpy>=2.0
+psutil>=6.0
+huggingface-hub>=0.34

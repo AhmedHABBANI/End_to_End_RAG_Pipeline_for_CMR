@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assistant documentaire CMR</title>
+  <link rel="stylesheet" href="/chat/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">CMR</span><div><strong>Assistant documentaire</strong><small>Rapports d’activité</small></div></div>
+    <label class="document-picker">Rapport<select id="document-select"></select></label>
+  </header>
+
+  <main class="chat-shell">
+    <section id="welcome" class="welcome">
+      <p class="eyebrow">Recherche augmentée par les documents</p>
+      <h1>Interrogez les rapports de la CMR</h1>
+      <p>Les réponses sont limitées au corpus sélectionné et accompagnées de leurs pages sources.</p>
+      <div class="suggestions">
+        <button data-question="Quelles sont les trois missions principales de la CMR ?">Les missions de la CMR</button>
+        <button data-question="Quel est l'âge moyen du personnel de la CMR en 2024 ?">Le capital humain</button>
+        <button data-question="Combien de bénéficiaires la CMR comptait-elle en 2024 ?">Les bénéficiaires</button>
+      </div>
+    </section>
+
+    <section id="conversation" class="conversation" aria-live="polite"></section>
+
+    <form id="chat-form" class="composer">
+      <label for="question" class="sr-only">Votre question</label>
+      <textarea id="question" rows="1" maxlength="1000" placeholder="Posez une question sur le rapport…" required></textarea>
+      <button id="send-button" type="submit" aria-label="Envoyer">→</button>
+      <p>Entrée pour envoyer · Les réponses peuvent prendre quelques secondes sur CPU.</p>
+    </form>
+  </main>
+
+  <dialog id="source-dialog">
+    <button id="source-close" aria-label="Fermer">×</button>
+    <div class="source-heading"><p class="eyebrow">Source documentaire</p><h2 id="source-title"></h2></div>
+    <img id="source-image" alt="Page source du rapport">
+  </dialog>
+
+  <template id="assistant-template">
+    <article class="message assistant-message">
+      <div class="avatar">CMR</div>
+      <div class="message-content">
+        <div class="progress-line"><span></span><em>Préparation…</em></div>
+        <p class="answer" hidden></p>
+        <div class="citations"></div>
+        <small class="timing"></small>
+      </div>
+    </article>
+  </template>
+  <script src="/chat/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+name: Amélioration
+description: Proposer une évolution du pipeline ou des interfaces
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Besoin
+      description: Quel problème utilisateur ou technique faut-il résoudre ?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposition
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Critères d'acceptation
